@@ -1,0 +1,46 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>eadc90c7-3c08-4b87-9c89-2866b681270c</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>PythonBookBrowser.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>PythonBookBrowser</Name>
+    <RootNamespace>PythonBookBrowser</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="PythonBookBrowser.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="alice_in_wonderland.txt" />
+    <Content Include="a_midsummer_nights_dream.txt" />
+    <Content Include="a_tale_of_two_cities.txt" />
+    <Content Include="beowulf.txt" />
+    <Content Include="frankenstein_or_the_modern_prometheus.txt" />
+    <Content Include="picture_of_dorian_gray.txt" />
+    <Content Include="the_adventures_of_sherlock_holmes.txt" />
+    <Content Include="the_great_getsby.txt" />
+    <Content Include="the_war_of_the_worlds.txt" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>
